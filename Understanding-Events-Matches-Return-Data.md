@@ -1,7 +1,7 @@
 Each element from events list it's a return from this request `https://www.sofascore.com/event/7674107/json?_=`
 
 Each element contains a data like this:
-`{
+```{
     "event": {
         "sport": {
             "name": "Football",
@@ -1969,5 +1969,5 @@ Each element contains a data like this:
         "homewins": 3,
         "awaywins": 1
     }
-}`
+}```
 
