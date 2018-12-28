@@ -1969,5 +1969,5 @@ Each element contains a data like this:
         "homewins": 3,
         "awaywins": 1
     }
-}```
+}
 
