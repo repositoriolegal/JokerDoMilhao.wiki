@@ -71,7 +71,7 @@
 			- suecia (allsvenskan)
 			- eua (MLS)
 			- brasil (série a e b)
-                        - premier league da Inglaterra
+			- premier league da Inglaterra
 			- paraguai
 			- holanda-eredivisie
 			- suiça- super league e challenge league
